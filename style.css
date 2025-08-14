@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3, #42a5f5);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.app-container {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #ffeb3b;
+}
+
+h2 {
+    color: #4cafef;
+    margin-bottom: 10px;
+}
+
+#question {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+#options button {
+    background: #42a5f5;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+#options button:hover {
+    background: #1e88e5;
+}
+
+#next-btn, #restart-btn, #joke-btn {
+    background: #ff5722;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 1rem;
+    color: white;
+}
+
+#next-btn:hover, #restart-btn:hover, #joke-btn:hover {
+    background: #e64a19;
+}
+
+.hidden {
+    display: none;
+}
+
+#joke {
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
