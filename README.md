@@ -14,3 +14,5 @@ Focused on responsive design, efficient code structure, and enhanced user experi
 Another step forward in improving my front-end development skills!
 
 OUTPUT:
+
+<img width="969" height="826" alt="Image" src="https://github.com/user-attachments/assets/12752854-ef16-47c1-b756-37e3b503ab7c" />
